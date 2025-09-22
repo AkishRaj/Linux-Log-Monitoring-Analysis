@@ -71,6 +71,14 @@ for line in process.stdout:
         
 Save it as log_monitor.py and run: python3 log_monitor.py 
 
+## outputs
+
+1.<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/e3dbb145-ce38-4e84-aa75-b68ba016c11f" />
+
+2.<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/2aa956ef-37d3-4571-b2e1-ca32d2edc6e5" />
+
+
+
 ## 📌 Future Improvements
 
 Save failed login attempts to a separate log file
