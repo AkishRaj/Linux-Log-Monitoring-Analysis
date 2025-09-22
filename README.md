@@ -56,13 +56,17 @@ sudo tail -f /var/log/syslog
 import subprocess
 
 cmd = ['tail', '-f', '/var/log/auth.log']
+
 print("Monitoring SSH logs for the failed logins....\n")
 
 process = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, bufsize=1)
 
 for line in process.stdout:
+
     print(line.strip(), flush=True)
+    
     if 'Failed password' in line:
+    
         print("ALERT : Failed login detected", flush=True)
         
 Save it as log_monitor.py and run: python3 log_monitor.py 
