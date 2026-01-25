@@ -53,15 +53,15 @@ sudo tail -f /var/log/syslog
 
 ## Example in Python
 
-import subprocess
+    import subprocess
 
-cmd = ['tail', '-f', '/var/log/auth.log']
+    cmd = ['tail', '-f', '/var/log/auth.log']
 
-print("Monitoring SSH logs for the failed logins....\n")
+    print("Monitoring SSH logs for the failed logins....\n")
 
-process = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, bufsize=1)
+    process = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, bufsize=1)
 
-for line in process.stdout:
+    for line in process.stdout:
 
     print(line.strip(), flush=True)
     
